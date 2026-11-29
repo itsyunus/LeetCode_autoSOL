@@ -1029,3 +1029,31 @@ RuntimeError: Failed to generate solution after 3 attempts. Last error: 503 UNAV
 2026-11-28 08:27:00,838 [INFO] src.browser_submitter: ✅ ACCEPTED — Runtime: 148 ms, Memory: 304.7 MB
 2026-11-28 08:27:00,842 [INFO] leetcode-auto-solver: 🎉 ACCEPTED!
 2026-11-28 08:27:00,843 [INFO] src.solutions_db: Saved solution: 3947_maximum-number-of-items-from-sale-ii.py
+2026-11-29 07:53:10,141 [INFO] src.leetcode_api: Problem 'example-problem' was accepted on challenge date 2026-11-12 — skipping.
+2026-11-29 07:53:10,142 [INFO] src.bulk_downloader: Index saved: 1 solutions indexed
+2026-11-29 07:53:10,143 [INFO] src.bulk_downloader: 🌐 Downloaded and cached cpp solution for climbing-stairs-ii from Doocs
+2026-11-29 07:53:10,143 [INFO] src.bulk_downloader: 📦 DB hit: climbing-stairs-ii [cpp] from doocs/leetcode
+2026-11-29 07:53:10,143 [INFO] src.bulk_downloader: No Doocs extension mapping for language unknown
+2026-11-29 07:53:10,146 [WARNING] leetcode-auto-solver: AI explanation failed; continuing without it: Gemini unavailable
+2026-11-29 07:53:10,166 [WARNING] leetcode-auto-solver: AI explanation exceeded 0.02 seconds; continuing without it.
+2026-11-29 07:53:10,166 [WARNING] leetcode-auto-solver: Runtime Error in python3; trying a fresh cpp solution.
+2026-11-29 07:53:10,167 [WARNING] leetcode-auto-solver: Runtime Error in python3; trying a fresh cpp solution.
+2026-11-29 07:53:10,167 [WARNING] leetcode-auto-solver: Runtime Error in python3; trying a fresh cpp solution.
+2026-11-29 07:53:10,167 [INFO] leetcode-auto-solver: cpp fallback passed sample tests.
+2026-11-29 07:53:13,894 [INFO] leetcode-auto-solver: ============================================================
+2026-11-29 07:53:13,895 [INFO] leetcode-auto-solver: 🚀 LeetCode Daily Auto-Solver — Starting Pipeline
+2026-11-29 07:53:13,895 [INFO] leetcode-auto-solver: ============================================================
+2026-11-29 07:53:13,986 [INFO] src.leetcode_api: Daily challenge: [2076] Process Restricted Friend Requests (Hard)
+2026-11-29 07:53:13,986 [INFO] leetcode-auto-solver: 📋 Daily Problem: [2076] Process Restricted Friend Requests (Hard)
+2026-11-29 07:53:14,114 [INFO] src.leetcode_api: Fetched details for: Process Restricted Friend Requests
+2026-11-29 07:53:14,114 [INFO] src.bulk_downloader: 📦 DB hit: process-restricted-friend-requests [python3] from walkccc/LeetCode
+2026-11-29 07:53:14,114 [INFO] leetcode-auto-solver: 📦 Found in bulk solutions DB — using pre-downloaded solution
+2026-11-29 07:53:14,115 [INFO] leetcode-auto-solver: Sample validation attempt 1/5
+2026-11-29 07:53:16,428 [INFO] src.browser_submitter: Browser context ready with session cookies
+2026-11-29 07:53:22,806 [INFO] leetcode-auto-solver: Sample tests passed
+2026-11-29 07:53:22,806 [INFO] leetcode-auto-solver: 📤 Submission attempt 1/5
+2026-11-29 07:53:22,838 [INFO] src.browser_submitter: Navigating to https://leetcode.com/problems/process-restricted-friend-requests/...
+2026-11-29 07:53:25,975 [INFO] src.browser_submitter: ✅ Submitted! Submission ID: 2205665842
+2026-11-29 07:53:31,201 [INFO] src.browser_submitter: ✅ ACCEPTED — Runtime: 1877 ms, Memory: 19.8 MB
+2026-11-29 07:53:31,205 [INFO] leetcode-auto-solver: 🎉 ACCEPTED!
+2026-11-29 07:53:31,206 [INFO] src.solutions_db: Saved solution: 2076_process-restricted-friend-requests.py

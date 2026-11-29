@@ -1,0 +1,25 @@
+{
+  "status": "accepted",
+  "date": "2026-11-29T07:53:13.894829+00:00",
+  "problem": {
+    "id": "2076",
+    "title": "Process Restricted Friend Requests",
+    "slug": "process-restricted-friend-requests",
+    "difficulty": "Hard",
+    "date": "2026-11-29",
+    "tags": [
+      "Union-Find",
+      "Graph Theory"
+    ]
+  },
+  "submission": {
+    "id": 2205665842,
+    "runtime": "1877 ms",
+    "memory": "19.8 MB",
+    "runtime_percentile": 21.163500000000063,
+    "memory_percentile": 49.6351,
+    "attempts": 1,
+    "language": "python3"
+  },
+  "error": null
+}

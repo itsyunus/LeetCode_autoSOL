@@ -123,12 +123,23 @@
         "fallback_from": "python3",
         "sample_validation_passed": true
       }
+    },
+    "process-restricted-friend-requests": {
+      "file": "2076_process-restricted-friend-requests.py",
+      "question_id": "2198",
+      "title": "Process Restricted Friend Requests",
+      "difficulty": "Hard",
+      "solved_at": "2026-11-29T07:53:31.206055+00:00",
+      "metadata": {
+        "frontend_id": "2076",
+        "source": "bulk_db"
+      }
     }
   },
   "stats": {
-    "total": 10,
+    "total": 11,
     "easy": 3,
     "medium": 5,
-    "hard": 2
+    "hard": 3
   }
 }
