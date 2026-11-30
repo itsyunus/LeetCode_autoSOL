@@ -1,0 +1,26 @@
+{
+  "status": "accepted",
+  "date": "2026-11-30T08:56:14.936217+00:00",
+  "problem": {
+    "id": "1357",
+    "title": "Apply Discount Every n Orders",
+    "slug": "apply-discount-every-n-orders",
+    "difficulty": "Medium",
+    "date": "2026-11-30",
+    "tags": [
+      "Array",
+      "Hash Table",
+      "Design"
+    ]
+  },
+  "submission": {
+    "id": 2206331313,
+    "runtime": "13 ms",
+    "memory": "132.1 MB",
+    "runtime_percentile": 54.54520000000001,
+    "memory_percentile": 8.441400000000016,
+    "attempts": 1,
+    "language": "cpp"
+  },
+  "error": null
+}
