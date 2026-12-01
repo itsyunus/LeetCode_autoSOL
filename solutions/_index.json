@@ -151,12 +151,23 @@
         "fallback_from": "python3",
         "sample_validation_passed": true
       }
+    },
+    "ugly-number-iii": {
+      "file": "1201_ugly-number-iii.py",
+      "question_id": "1307",
+      "title": "Ugly Number III",
+      "difficulty": "Medium",
+      "solved_at": "2026-12-01T08:53:22.347795+00:00",
+      "metadata": {
+        "frontend_id": "1201",
+        "source": "bulk_db"
+      }
     }
   },
   "stats": {
-    "total": 12,
+    "total": 13,
     "easy": 3,
-    "medium": 6,
+    "medium": 7,
     "hard": 3
   }
 }

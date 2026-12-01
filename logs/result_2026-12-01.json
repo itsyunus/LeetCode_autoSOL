@@ -1,0 +1,31 @@
+{
+  "status": "accepted",
+  "date": "2026-12-01T08:53:06.038298+00:00",
+  "problem": {
+    "id": "1201",
+    "title": "Ugly Number III",
+    "slug": "ugly-number-iii",
+    "difficulty": "Medium",
+    "date": "2026-12-01",
+    "tags": [
+      "Math",
+      "Binary Search",
+      "Combinatorics",
+      "Number Theory",
+      "Least Common Multiple",
+      "Euclidean Algorithm",
+      "Greatest Common Divisor",
+      "Inclusion-Exclusion Principle"
+    ]
+  },
+  "submission": {
+    "id": 2207041607,
+    "runtime": "0 ms",
+    "memory": "19.4 MB",
+    "runtime_percentile": 100,
+    "memory_percentile": 40.72160000000001,
+    "attempts": 1,
+    "language": "python3"
+  },
+  "error": null
+}

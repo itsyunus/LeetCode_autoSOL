@@ -983,13 +983,6 @@
     "file": "code/apply-discount-every-n-orders.py",
     "id": "1357",
     "languages": {
-      "cpp": {
-        "file": "code/apply-discount-every-n-orders.cpp",
-        "language": "cpp",
-        "license": "CC-BY-SA-4.0",
-        "source": "doocs/leetcode",
-        "source_url": "https://github.com/doocs/leetcode/blob/main/solution/1300-1399/1357.Apply%20Discount%20Every%20n%20Orders/Solution.cpp"
-      },
       "python3": {
         "file": "code/apply-discount-every-n-orders.py",
         "language": "python3",

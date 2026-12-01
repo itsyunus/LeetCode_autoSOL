@@ -1090,3 +1090,31 @@ RuntimeError: Failed to generate solution after 3 attempts. Last error: 503 UNAV
 2026-11-30 08:56:30,117 [INFO] src.browser_submitter: ✅ ACCEPTED — Runtime: 13 ms, Memory: 132.1 MB
 2026-11-30 08:56:30,121 [INFO] leetcode-auto-solver: 🎉 ACCEPTED!
 2026-11-30 08:56:30,121 [INFO] src.solutions_db: Saved solution: 1357_apply-discount-every-n-orders.py
+2026-12-01 08:53:02,282 [INFO] src.leetcode_api: Problem 'example-problem' was accepted on challenge date 2026-11-12 — skipping.
+2026-12-01 08:53:02,284 [INFO] src.bulk_downloader: Index saved: 1 solutions indexed
+2026-12-01 08:53:02,284 [INFO] src.bulk_downloader: 🌐 Downloaded and cached cpp solution for climbing-stairs-ii from Doocs
+2026-12-01 08:53:02,284 [INFO] src.bulk_downloader: 📦 DB hit: climbing-stairs-ii [cpp] from doocs/leetcode
+2026-12-01 08:53:02,285 [INFO] src.bulk_downloader: No Doocs extension mapping for language unknown
+2026-12-01 08:53:02,287 [WARNING] leetcode-auto-solver: AI explanation failed; continuing without it: Gemini unavailable
+2026-12-01 08:53:02,307 [WARNING] leetcode-auto-solver: AI explanation exceeded 0.02 seconds; continuing without it.
+2026-12-01 08:53:02,308 [WARNING] leetcode-auto-solver: Runtime Error in python3; trying a fresh cpp solution.
+2026-12-01 08:53:02,308 [WARNING] leetcode-auto-solver: Runtime Error in python3; trying a fresh cpp solution.
+2026-12-01 08:53:02,309 [WARNING] leetcode-auto-solver: Runtime Error in python3; trying a fresh cpp solution.
+2026-12-01 08:53:02,309 [INFO] leetcode-auto-solver: cpp fallback passed sample tests.
+2026-12-01 08:53:06,038 [INFO] leetcode-auto-solver: ============================================================
+2026-12-01 08:53:06,038 [INFO] leetcode-auto-solver: 🚀 LeetCode Daily Auto-Solver — Starting Pipeline
+2026-12-01 08:53:06,038 [INFO] leetcode-auto-solver: ============================================================
+2026-12-01 08:53:06,159 [INFO] src.leetcode_api: Daily challenge: [1201] Ugly Number III (Medium)
+2026-12-01 08:53:06,159 [INFO] leetcode-auto-solver: 📋 Daily Problem: [1201] Ugly Number III (Medium)
+2026-12-01 08:53:06,279 [INFO] src.leetcode_api: Fetched details for: Ugly Number III
+2026-12-01 08:53:06,279 [INFO] src.bulk_downloader: 📦 DB hit: ugly-number-iii [python3] from walkccc/LeetCode
+2026-12-01 08:53:06,279 [INFO] leetcode-auto-solver: 📦 Found in bulk solutions DB — using pre-downloaded solution
+2026-12-01 08:53:06,280 [INFO] leetcode-auto-solver: Sample validation attempt 1/5
+2026-12-01 08:53:09,595 [INFO] src.browser_submitter: Browser context ready with session cookies
+2026-12-01 08:53:15,959 [INFO] leetcode-auto-solver: Sample tests passed
+2026-12-01 08:53:15,960 [INFO] leetcode-auto-solver: 📤 Submission attempt 1/5
+2026-12-01 08:53:15,990 [INFO] src.browser_submitter: Navigating to https://leetcode.com/problems/ugly-number-iii/...
+2026-12-01 08:53:19,146 [INFO] src.browser_submitter: ✅ Submitted! Submission ID: 2207041607
+2026-12-01 08:53:22,342 [INFO] src.browser_submitter: ✅ ACCEPTED — Runtime: 0 ms, Memory: 19.4 MB
+2026-12-01 08:53:22,347 [INFO] leetcode-auto-solver: 🎉 ACCEPTED!
+2026-12-01 08:53:22,348 [INFO] src.solutions_db: Saved solution: 1201_ugly-number-iii.py
