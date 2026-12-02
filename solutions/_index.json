@@ -162,12 +162,23 @@
         "frontend_id": "1201",
         "source": "bulk_db"
       }
+    },
+    "smallest-string-with-swaps": {
+      "file": "1202_smallest-string-with-swaps.py",
+      "question_id": "1308",
+      "title": "Smallest String With Swaps",
+      "difficulty": "Medium",
+      "solved_at": "2026-12-02T05:12:02.193488+00:00",
+      "metadata": {
+        "frontend_id": "1202",
+        "source": "bulk_db"
+      }
     }
   },
   "stats": {
-    "total": 13,
+    "total": 14,
     "easy": 3,
-    "medium": 7,
+    "medium": 8,
     "hard": 3
   }
 }

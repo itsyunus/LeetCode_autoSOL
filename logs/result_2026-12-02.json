@@ -1,0 +1,30 @@
+{
+  "status": "accepted",
+  "date": "2026-12-02T05:11:47.222547+00:00",
+  "problem": {
+    "id": "1202",
+    "title": "Smallest String With Swaps",
+    "slug": "smallest-string-with-swaps",
+    "difficulty": "Medium",
+    "date": "2026-12-02",
+    "tags": [
+      "Array",
+      "Hash Table",
+      "String",
+      "Depth-First Search",
+      "Breadth-First Search",
+      "Union-Find",
+      "Sorting"
+    ]
+  },
+  "submission": {
+    "id": 2207638301,
+    "runtime": "90 ms",
+    "memory": "44.4 MB",
+    "runtime_percentile": 88.0791,
+    "memory_percentile": 83.3332,
+    "attempts": 1,
+    "language": "python3"
+  },
+  "error": null
+}
