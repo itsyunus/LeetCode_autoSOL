@@ -1,0 +1,25 @@
+{
+  "status": "submitted_unverified",
+  "date": "2026-12-03T05:10:29.807491+00:00",
+  "problem": {
+    "id": "1203",
+    "title": "Sort Items by Groups Respecting Dependencies",
+    "slug": "sort-items-by-groups-respecting-dependencies",
+    "difficulty": "Hard",
+    "date": "2026-12-03",
+    "tags": [
+      "Depth-First Search",
+      "Breadth-First Search",
+      "Graph Theory",
+      "Topological Sort",
+      "Directed Acyclic Graph"
+    ]
+  },
+  "submission": {
+    "id": 2208366639,
+    "status": "verification_pending",
+    "language": "python3",
+    "attempts": 1
+  },
+  "error": "LeetCode returned submission ID 2208366639, but REST polling and GraphQL reconciliation could not confirm a terminal verdict: Could not verify submission 2208366639 after 20 polls; the submission may still be processing. The solver stopped to avoid a duplicate submission."
+}
