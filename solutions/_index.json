@@ -173,11 +173,29 @@
         "frontend_id": "1202",
         "source": "bulk_db"
       }
+    },
+    "first-matching-character-from-both-ends": {
+      "file": "3884_first-matching-character-from-both-ends.py",
+      "question_id": "4264",
+      "title": "First Matching Character From Both Ends",
+      "difficulty": "Easy",
+      "solved_at": "2026-12-04T16:21:13.697263+00:00",
+      "metadata": {
+        "frontend_id": "3884",
+        "attempts": 1,
+        "model": "gemini-3.8-flash",
+        "language": "cpp",
+        "question_id": "4264",
+        "title": "First Matching Character From Both Ends",
+        "source": "ai_language_fallback",
+        "fallback_from": "python3",
+        "sample_validation_passed": true
+      }
     }
   },
   "stats": {
-    "total": 14,
-    "easy": 3,
+    "total": 15,
+    "easy": 4,
     "medium": 8,
     "hard": 3
   }

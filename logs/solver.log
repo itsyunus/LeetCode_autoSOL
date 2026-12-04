@@ -1302,3 +1302,38 @@ Traceback (most recent call last):
   File "/home/runner/work/LeetCode_autoSOL/LeetCode_autoSOL/src/browser_submitter.py", line 320, in run_code
     raise RuntimeError(f"Run returned {result['status']}")
 RuntimeError: Run returned 403
+2026-12-04 16:17:49,985 [INFO] src.leetcode_api: Problem 'example-problem' was accepted on challenge date 2026-11-12 — skipping.
+2026-12-04 16:17:49,987 [INFO] src.bulk_downloader: Index saved: 1 solutions indexed
+2026-12-04 16:17:49,987 [INFO] src.bulk_downloader: 🌐 Downloaded and cached cpp solution for climbing-stairs-ii from Doocs
+2026-12-04 16:17:49,987 [INFO] src.bulk_downloader: 📦 DB hit: climbing-stairs-ii [cpp] from doocs/leetcode
+2026-12-04 16:17:49,987 [INFO] src.bulk_downloader: No Doocs extension mapping for language unknown
+2026-12-04 16:17:49,990 [WARNING] leetcode-auto-solver: AI explanation failed; continuing without it: Gemini unavailable
+2026-12-04 16:17:50,010 [WARNING] leetcode-auto-solver: AI explanation exceeded 0.02 seconds; continuing without it.
+2026-12-04 16:17:50,010 [WARNING] leetcode-auto-solver: Runtime Error in python3; trying a fresh cpp solution.
+2026-12-04 16:17:50,011 [WARNING] leetcode-auto-solver: Runtime Error in python3; trying a fresh cpp solution.
+2026-12-04 16:17:50,011 [WARNING] leetcode-auto-solver: Runtime Error in python3; trying a fresh cpp solution.
+2026-12-04 16:17:50,011 [INFO] leetcode-auto-solver: cpp fallback passed sample tests.
+2026-12-04 16:17:51,669 [INFO] leetcode-auto-solver: ============================================================
+2026-12-04 16:17:51,669 [INFO] leetcode-auto-solver: 🚀 LeetCode Daily Auto-Solver — Starting Pipeline
+2026-12-04 16:17:51,669 [INFO] leetcode-auto-solver: ============================================================
+2026-12-04 16:17:51,796 [INFO] src.leetcode_api: Daily challenge: [3884] First Matching Character From Both Ends (Easy)
+2026-12-04 16:17:51,796 [INFO] leetcode-auto-solver: 📋 Daily Problem: [3884] First Matching Character From Both Ends (Easy)
+2026-12-04 16:17:52,032 [INFO] src.leetcode_api: Fetched details for: First Matching Character From Both Ends
+2026-12-04 16:17:52,033 [INFO] src.bulk_downloader: 📦 DB hit: first-matching-character-from-both-ends [python3] from kamyu104/LeetCode-Solutions
+2026-12-04 16:17:52,033 [INFO] leetcode-auto-solver: 📦 Found in bulk solutions DB — using pre-downloaded solution
+2026-12-04 16:17:52,033 [INFO] leetcode-auto-solver: Sample validation attempt 1/5
+2026-12-04 16:17:55,024 [INFO] src.browser_submitter: Browser context ready with session cookies
+2026-12-04 16:18:01,797 [WARNING] leetcode-auto-solver: Runtime Error in python3; trying a fresh cpp solution.
+2026-12-04 16:18:01,824 [WARNING] src.bulk_downloader: Online solution lookup failed for first-matching-character-from-both-ends: 403 Client Error: rate limit exceeded for url: https://api.github.com/repos/doocs/leetcode/contents/solution/3800-3899
+2026-12-04 16:18:01,825 [INFO] src.solver: Generation attempt 1/3...
+2026-12-04 16:18:01,834 [INFO] google_genai.models: AFC is enabled with max remote calls: 10.
+2026-12-04 16:21:00,621 [INFO] httpx2: HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.8-flash:generateContent "HTTP/1.1 200 OK"
+2026-12-04 16:21:00,627 [INFO] src.solver: Solution generated successfully on attempt 1
+2026-12-04 16:21:07,143 [INFO] leetcode-auto-solver: cpp fallback passed sample tests.
+2026-12-04 16:21:07,143 [INFO] leetcode-auto-solver: Runtime-error fallback passed samples in cpp.
+2026-12-04 16:21:07,143 [INFO] leetcode-auto-solver: 📤 Submission attempt 1/5
+2026-12-04 16:21:07,169 [INFO] src.browser_submitter: Navigating to https://leetcode.com/problems/first-matching-character-from-both-ends/...
+2026-12-04 16:21:10,384 [INFO] src.browser_submitter: ✅ Submitted! Submission ID: 2209463075
+2026-12-04 16:21:13,690 [INFO] src.browser_submitter: ✅ ACCEPTED — Runtime: 0 ms, Memory: 8.8 MB
+2026-12-04 16:21:13,696 [INFO] leetcode-auto-solver: 🎉 ACCEPTED!
+2026-12-04 16:21:13,697 [INFO] src.solutions_db: Saved solution: 3884_first-matching-character-from-both-ends.py

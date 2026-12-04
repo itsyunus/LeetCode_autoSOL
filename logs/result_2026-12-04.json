@@ -1,6 +1,6 @@
 {
-  "status": "auth_rejected",
-  "date": "2026-12-04T16:15:34.802222+00:00",
+  "status": "accepted",
+  "date": "2026-12-04T16:17:51.669499+00:00",
   "problem": {
     "id": "3884",
     "title": "First Matching Character From Both Ends",
@@ -12,6 +12,14 @@
       "String"
     ]
   },
-  "submission": null,
-  "error": "LeetCode rejected validation authentication (HTTP 403)."
+  "submission": {
+    "id": 2209463075,
+    "runtime": "0 ms",
+    "memory": "8.8 MB",
+    "runtime_percentile": 100,
+    "memory_percentile": 55.37059999999998,
+    "attempts": 1,
+    "language": "cpp"
+  },
+  "error": null
 }
