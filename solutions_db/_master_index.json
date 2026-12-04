@@ -17321,6 +17321,13 @@
     "file": "code/first-matching-character-from-both-ends.py",
     "id": "0",
     "languages": {
+      "cpp": {
+        "file": "code/first-matching-character-from-both-ends.cpp",
+        "language": "cpp",
+        "license": "CC-BY-SA-4.0",
+        "source": "doocs/leetcode",
+        "source_url": "https://github.com/doocs/leetcode/blob/main/solution/3800-3899/3884.First%20Matching%20Character%20From%20Both%20Ends/Solution.cpp"
+      },
       "python3": {
         "file": "code/first-matching-character-from-both-ends.py",
         "language": "python3",
