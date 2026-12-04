@@ -1267,3 +1267,38 @@ Traceback (most recent call last):
   File "/home/runner/work/LeetCode_autoSOL/LeetCode_autoSOL/src/browser_submitter.py", line 320, in run_code
     raise RuntimeError(f"Run returned {result['status']}")
 RuntimeError: Run returned 403
+2026-12-04 16:15:31,452 [INFO] src.leetcode_api: Problem 'example-problem' was accepted on challenge date 2026-11-12 — skipping.
+2026-12-04 16:15:31,453 [INFO] src.bulk_downloader: Index saved: 1 solutions indexed
+2026-12-04 16:15:31,453 [INFO] src.bulk_downloader: 🌐 Downloaded and cached cpp solution for climbing-stairs-ii from Doocs
+2026-12-04 16:15:31,453 [INFO] src.bulk_downloader: 📦 DB hit: climbing-stairs-ii [cpp] from doocs/leetcode
+2026-12-04 16:15:31,454 [INFO] src.bulk_downloader: No Doocs extension mapping for language unknown
+2026-12-04 16:15:31,457 [WARNING] leetcode-auto-solver: AI explanation failed; continuing without it: Gemini unavailable
+2026-12-04 16:15:31,477 [WARNING] leetcode-auto-solver: AI explanation exceeded 0.02 seconds; continuing without it.
+2026-12-04 16:15:31,478 [WARNING] leetcode-auto-solver: Runtime Error in python3; trying a fresh cpp solution.
+2026-12-04 16:15:31,478 [WARNING] leetcode-auto-solver: Runtime Error in python3; trying a fresh cpp solution.
+2026-12-04 16:15:31,478 [WARNING] leetcode-auto-solver: Runtime Error in python3; trying a fresh cpp solution.
+2026-12-04 16:15:31,478 [INFO] leetcode-auto-solver: cpp fallback passed sample tests.
+2026-12-04 16:15:34,802 [INFO] leetcode-auto-solver: ============================================================
+2026-12-04 16:15:34,802 [INFO] leetcode-auto-solver: 🚀 LeetCode Daily Auto-Solver — Starting Pipeline
+2026-12-04 16:15:34,802 [INFO] leetcode-auto-solver: ============================================================
+2026-12-04 16:15:35,155 [INFO] src.leetcode_api: Daily challenge: [3884] First Matching Character From Both Ends (Easy)
+2026-12-04 16:15:35,155 [INFO] leetcode-auto-solver: 📋 Daily Problem: [3884] First Matching Character From Both Ends (Easy)
+2026-12-04 16:15:35,532 [INFO] src.leetcode_api: Fetched details for: First Matching Character From Both Ends
+2026-12-04 16:15:35,532 [INFO] src.bulk_downloader: 📦 DB hit: first-matching-character-from-both-ends [python3] from kamyu104/LeetCode-Solutions
+2026-12-04 16:15:35,532 [INFO] leetcode-auto-solver: 📦 Found in bulk solutions DB — using pre-downloaded solution
+2026-12-04 16:15:35,532 [INFO] leetcode-auto-solver: Sample validation attempt 1/5
+2026-12-04 16:15:36,281 [INFO] src.browser_submitter: Browser context ready with session cookies
+2026-12-04 16:15:43,228 [WARNING] leetcode-auto-solver: Runtime Error in python3; trying a fresh cpp solution.
+2026-12-04 16:15:43,932 [INFO] src.bulk_downloader: Index saved: 3740 solutions indexed
+2026-12-04 16:15:43,932 [INFO] src.bulk_downloader: 🌐 Downloaded and cached cpp solution for first-matching-character-from-both-ends from Doocs
+2026-12-04 16:15:47,854 [ERROR] leetcode-auto-solver: Sample validation could not be completed
+Traceback (most recent call last):
+  File "/home/runner/work/LeetCode_autoSOL/LeetCode_autoSOL/src/main.py", line 322, in run
+    fallback = self._next_runtime_fallback(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/LeetCode_autoSOL/LeetCode_autoSOL/src/main.py", line 101, in _next_runtime_fallback
+    sample_result = self.browser.run_code(slug, qid, candidate, sample_tests, language)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/LeetCode_autoSOL/LeetCode_autoSOL/src/browser_submitter.py", line 320, in run_code
+    raise RuntimeError(f"Run returned {result['status']}")
+RuntimeError: Run returned 403
