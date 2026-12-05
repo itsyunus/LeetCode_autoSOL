@@ -1,0 +1,23 @@
+{
+  "status": "submitted_unverified",
+  "date": "2026-12-05T08:19:57.153792+00:00",
+  "problem": {
+    "id": "3561",
+    "title": "Resulting String After Adjacent Removals",
+    "slug": "resulting-string-after-adjacent-removals",
+    "difficulty": "Medium",
+    "date": "2026-12-05",
+    "tags": [
+      "String",
+      "Stack",
+      "Simulation"
+    ]
+  },
+  "submission": {
+    "id": 2209846568,
+    "status": "verification_pending",
+    "language": "python3",
+    "attempts": 1
+  },
+  "error": "LeetCode returned submission ID 2209846568, but REST polling and GraphQL reconciliation could not confirm a terminal verdict: Could not verify submission 2209846568 after 20 polls; the submission may still be processing. The solver stopped to avoid a duplicate submission."
+}
