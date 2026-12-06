@@ -191,12 +191,23 @@
         "fallback_from": "python3",
         "sample_validation_passed": true
       }
+    },
+    "valid-arrangement-of-pairs": {
+      "file": "2097_valid-arrangement-of-pairs.py",
+      "question_id": "2201",
+      "title": "Valid Arrangement of Pairs",
+      "difficulty": "Hard",
+      "solved_at": "2026-12-06T13:54:25.930748+00:00",
+      "metadata": {
+        "frontend_id": "2097",
+        "source": "bulk_db"
+      }
     }
   },
   "stats": {
-    "total": 15,
+    "total": 16,
     "easy": 4,
     "medium": 8,
-    "hard": 3
+    "hard": 4
   }
 }

@@ -1,0 +1,29 @@
+{
+  "status": "accepted",
+  "date": "2026-12-06T13:54:08.578392+00:00",
+  "problem": {
+    "id": "2097",
+    "title": "Valid Arrangement of Pairs",
+    "slug": "valid-arrangement-of-pairs",
+    "difficulty": "Hard",
+    "date": "2026-12-06",
+    "tags": [
+      "Array",
+      "Depth-First Search",
+      "Graph Theory",
+      "Eulerian Circuit",
+      "Eulerian Path",
+      "Semi-Eulerian Graph"
+    ]
+  },
+  "submission": {
+    "id": 2210808406,
+    "runtime": "453 ms",
+    "memory": "123.9 MB",
+    "runtime_percentile": 23.70810000000016,
+    "memory_percentile": 10.34730000000016,
+    "attempts": 1,
+    "language": "python3"
+  },
+  "error": null
+}

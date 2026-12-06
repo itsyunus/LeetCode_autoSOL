@@ -1315,6 +1315,20 @@
     "source": "walkccc/LeetCode",
     "title": "Assign Elements to Groups with Constraints"
   },
+  "assign-umbrella-on-rainy-days": {
+    "file": "code/assign-umbrella-on-rainy-days.py",
+    "id": "0",
+    "languages": {
+      "python3": {
+        "file": "code/assign-umbrella-on-rainy-days.py",
+        "language": "python3",
+        "source": "kamyu104/LeetCode-Solutions"
+      }
+    },
+    "slug": "assign-umbrella-on-rainy-days",
+    "source": "kamyu104/LeetCode-Solutions",
+    "title": "Assign Umbrella On Rainy Days"
+  },
   "asteroid-collision": {
     "file": "code/asteroid-collision.py",
     "id": "735",
@@ -6453,6 +6467,20 @@
     "source": "kamyu104/LeetCode-Solutions",
     "title": "Count Distinct Ways To Form Target From Two Strings"
   },
+  "count-dominant-elements": {
+    "file": "code/count-dominant-elements.py",
+    "id": "0",
+    "languages": {
+      "python3": {
+        "file": "code/count-dominant-elements.py",
+        "language": "python3",
+        "source": "kamyu104/LeetCode-Solutions"
+      }
+    },
+    "slug": "count-dominant-elements",
+    "source": "kamyu104/LeetCode-Solutions",
+    "title": "Count Dominant Elements"
+  },
   "count-dominant-indices": {
     "file": "code/count-dominant-indices.py",
     "id": "0",
@@ -6886,6 +6914,20 @@
     "slug": "count-items-matching-a-rule",
     "source": "kamyu104/LeetCode-Solutions",
     "title": "Count Items Matching A Rule"
+  },
+  "count-k-products-in-range": {
+    "file": "code/count-k-products-in-range.py",
+    "id": "0",
+    "languages": {
+      "python3": {
+        "file": "code/count-k-products-in-range.py",
+        "language": "python3",
+        "source": "kamyu104/LeetCode-Solutions"
+      }
+    },
+    "slug": "count-k-products-in-range",
+    "source": "kamyu104/LeetCode-Solutions",
+    "title": "Count K Products In Range"
   },
   "count-k-reducible-numbers-less-than-n": {
     "file": "code/count-k-reducible-numbers-less-than-n.py",
@@ -9126,6 +9168,20 @@
     "slug": "count-unreachable-pairs-of-nodes-in-an-undirected-graph",
     "source": "walkccc/LeetCode",
     "title": "Count Unreachable Pairs of Nodes in an Undirected Graph"
+  },
+  "count-valid-k-distance-strings": {
+    "file": "code/count-valid-k-distance-strings.py",
+    "id": "0",
+    "languages": {
+      "python3": {
+        "file": "code/count-valid-k-distance-strings.py",
+        "language": "python3",
+        "source": "kamyu104/LeetCode-Solutions"
+      }
+    },
+    "slug": "count-valid-k-distance-strings",
+    "source": "kamyu104/LeetCode-Solutions",
+    "title": "Count Valid K Distance Strings"
   },
   "count-valid-paths-in-a-tree": {
     "file": "code/count-valid-paths-in-a-tree.py",
@@ -12360,6 +12416,20 @@
     "slug": "earliest-second-to-mark-indices-ii",
     "source": "walkccc/LeetCode",
     "title": "Earliest Second to Mark Indices II"
+  },
+  "earliest-signal-activation-times": {
+    "file": "code/earliest-signal-activation-times.py",
+    "id": "0",
+    "languages": {
+      "python3": {
+        "file": "code/earliest-signal-activation-times.py",
+        "language": "python3",
+        "source": "kamyu104/LeetCode-Solutions"
+      }
+    },
+    "slug": "earliest-signal-activation-times",
+    "source": "kamyu104/LeetCode-Solutions",
+    "title": "Earliest Signal Activation Times"
   },
   "earliest-time-to-finish-one-task": {
     "file": "code/earliest-time-to-finish-one-task.py",
@@ -16280,6 +16350,20 @@
     "slug": "find-the-minimum-possible-sum-of-a-beautiful-array",
     "source": "walkccc/LeetCode",
     "title": "Find the Minimum Possible Sum of a Beautiful Array"
+  },
+  "find-the-mirror-exception": {
+    "file": "code/find-the-mirror-exception.py",
+    "id": "0",
+    "languages": {
+      "python3": {
+        "file": "code/find-the-mirror-exception.py",
+        "language": "python3",
+        "source": "kamyu104/LeetCode-Solutions"
+      }
+    },
+    "slug": "find-the-mirror-exception",
+    "source": "kamyu104/LeetCode-Solutions",
+    "title": "Find The Mirror Exception"
   },
   "find-the-most-common-response": {
     "file": "code/find-the-most-common-response.py",
@@ -25129,6 +25213,20 @@
     "source": "walkccc/LeetCode",
     "title": "Maximum Beauty of an Array After Applying Operation"
   },
+  "maximum-billboard-revenue": {
+    "file": "code/maximum-billboard-revenue.py",
+    "id": "0",
+    "languages": {
+      "python3": {
+        "file": "code/maximum-billboard-revenue.py",
+        "language": "python3",
+        "source": "kamyu104/LeetCode-Solutions"
+      }
+    },
+    "slug": "maximum-billboard-revenue",
+    "source": "kamyu104/LeetCode-Solutions",
+    "title": "Maximum Billboard Revenue"
+  },
   "maximum-binary-string-after-change": {
     "file": "code/maximum-binary-string-after-change.py",
     "id": "1702",
@@ -31009,6 +31107,20 @@
     "source": "walkccc/LeetCode",
     "title": "Minimum Cost to Cut a Stick"
   },
+  "minimum-cost-to-delete-array": {
+    "file": "code/minimum-cost-to-delete-array.py",
+    "id": "0",
+    "languages": {
+      "python3": {
+        "file": "code/minimum-cost-to-delete-array.py",
+        "language": "python3",
+        "source": "kamyu104/LeetCode-Solutions"
+      }
+    },
+    "slug": "minimum-cost-to-delete-array",
+    "source": "kamyu104/LeetCode-Solutions",
+    "title": "Minimum Cost To Delete Array"
+  },
   "minimum-cost-to-divide-array-into-subarrays": {
     "file": "code/minimum-cost-to-divide-array-into-subarrays.py",
     "id": "3500",
@@ -31064,6 +31176,20 @@
     "slug": "minimum-cost-to-hire-k-workers",
     "source": "walkccc/LeetCode",
     "title": "Minimum Cost to Hire K Workers"
+  },
+  "minimum-cost-to-make-all-array-elements-equal": {
+    "file": "code/minimum-cost-to-make-all-array-elements-equal.py",
+    "id": "0",
+    "languages": {
+      "python3": {
+        "file": "code/minimum-cost-to-make-all-array-elements-equal.py",
+        "language": "python3",
+        "source": "kamyu104/LeetCode-Solutions"
+      }
+    },
+    "slug": "minimum-cost-to-make-all-array-elements-equal",
+    "source": "kamyu104/LeetCode-Solutions",
+    "title": "Minimum Cost To Make All Array Elements Equal"
   },
   "minimum-cost-to-make-all-characters-equal": {
     "file": "code/minimum-cost-to-make-all-characters-equal.py",
@@ -34089,6 +34215,34 @@
     "source": "walkccc/LeetCode",
     "title": "Minimum Operations to Make Median of Array Equal to K"
   },
+  "minimum-operations-to-make-mountain-array-i": {
+    "file": "code/minimum-operations-to-make-mountain-array-i.py",
+    "id": "0",
+    "languages": {
+      "python3": {
+        "file": "code/minimum-operations-to-make-mountain-array-i.py",
+        "language": "python3",
+        "source": "kamyu104/LeetCode-Solutions"
+      }
+    },
+    "slug": "minimum-operations-to-make-mountain-array-i",
+    "source": "kamyu104/LeetCode-Solutions",
+    "title": "Minimum Operations To Make Mountain Array I"
+  },
+  "minimum-operations-to-make-mountain-array-ii": {
+    "file": "code/minimum-operations-to-make-mountain-array-ii.py",
+    "id": "0",
+    "languages": {
+      "python3": {
+        "file": "code/minimum-operations-to-make-mountain-array-ii.py",
+        "language": "python3",
+        "source": "kamyu104/LeetCode-Solutions"
+      }
+    },
+    "slug": "minimum-operations-to-make-mountain-array-ii",
+    "source": "kamyu104/LeetCode-Solutions",
+    "title": "Minimum Operations To Make Mountain Array Ii"
+  },
   "minimum-operations-to-make-numbers-non-positive": {
     "file": "code/minimum-operations-to-make-numbers-non-positive.py",
     "id": "2702",
@@ -34593,6 +34747,20 @@
     "source": "kamyu104/LeetCode-Solutions",
     "title": "Minimum Queen Moves To Reach Target"
   },
+  "minimum-range-after-sum-operations": {
+    "file": "code/minimum-range-after-sum-operations.py",
+    "id": "0",
+    "languages": {
+      "python3": {
+        "file": "code/minimum-range-after-sum-operations.py",
+        "language": "python3",
+        "source": "kamyu104/LeetCode-Solutions"
+      }
+    },
+    "slug": "minimum-range-after-sum-operations",
+    "source": "kamyu104/LeetCode-Solutions",
+    "title": "Minimum Range After Sum Operations"
+  },
   "minimum-recolors-to-get-k-consecutive-black-blocks": {
     "file": "code/minimum-recolors-to-get-k-consecutive-black-blocks.py",
     "id": "2379",
@@ -34858,6 +35026,20 @@
     "slug": "minimum-sensors-to-cover-grid",
     "source": "kamyu104/LeetCode-Solutions",
     "title": "Minimum Sensors To Cover Grid"
+  },
+  "minimum-set-bits-in-a-valid-integer": {
+    "file": "code/minimum-set-bits-in-a-valid-integer.py",
+    "id": "0",
+    "languages": {
+      "python3": {
+        "file": "code/minimum-set-bits-in-a-valid-integer.py",
+        "language": "python3",
+        "source": "kamyu104/LeetCode-Solutions"
+      }
+    },
+    "slug": "minimum-set-bits-in-a-valid-integer",
+    "source": "kamyu104/LeetCode-Solutions",
+    "title": "Minimum Set Bits In A Valid Integer"
   },
   "minimum-sideway-jumps": {
     "file": "code/minimum-sideway-jumps.py",
@@ -51826,6 +52008,20 @@
     "slug": "web-crawler-multithreaded",
     "source": "kamyu104/LeetCode-Solutions",
     "title": "Web Crawler Multithreaded"
+  },
+  "weighted-range-sum-queries": {
+    "file": "code/weighted-range-sum-queries.py",
+    "id": "0",
+    "languages": {
+      "python3": {
+        "file": "code/weighted-range-sum-queries.py",
+        "language": "python3",
+        "source": "kamyu104/LeetCode-Solutions"
+      }
+    },
+    "slug": "weighted-range-sum-queries",
+    "source": "kamyu104/LeetCode-Solutions",
+    "title": "Weighted Range Sum Queries"
   },
   "weighted-sum-of-a-tree": {
     "file": "code/weighted-sum-of-a-tree.py",
