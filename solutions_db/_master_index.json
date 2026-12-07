@@ -33039,6 +33039,20 @@
     "source": "kamyu104/LeetCode-Solutions",
     "title": "Minimum Number Of Flips To Reverse Binary String"
   },
+  "minimum-number-of-food-buckets-to-feed-the-hamsters": {
+    "id": "2086",
+    "languages": {
+      "python3": {
+        "file": "code/minimum-number-of-food-buckets-to-feed-the-hamsters.py",
+        "language": "python3",
+        "license": "CC-BY-SA-4.0",
+        "source": "doocs/leetcode",
+        "source_url": "https://github.com/doocs/leetcode/blob/main/solution/2000-2099/2086.Minimum%20Number%20of%20Food%20Buckets%20to%20Feed%20the%20Hamsters/Solution.py"
+      }
+    },
+    "slug": "minimum-number-of-food-buckets-to-feed-the-hamsters",
+    "title": "Minimum Number of Food Buckets to Feed the Hamsters"
+  },
   "minimum-number-of-frogs-croaking": {
     "file": "code/minimum-number-of-frogs-croaking.py",
     "id": "1419",

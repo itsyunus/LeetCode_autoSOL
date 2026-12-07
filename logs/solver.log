@@ -1451,3 +1451,35 @@ RuntimeError: Run returned 403
 2026-12-06 13:54:25,925 [INFO] src.browser_submitter: ✅ ACCEPTED — Runtime: 453 ms, Memory: 123.9 MB
 2026-12-06 13:54:25,930 [INFO] leetcode-auto-solver: 🎉 ACCEPTED!
 2026-12-06 13:54:25,931 [INFO] src.solutions_db: Saved solution: 2097_valid-arrangement-of-pairs.py
+2026-12-07 08:51:04,679 [INFO] src.leetcode_api: Problem 'example-problem' was accepted on challenge date 2026-11-12 — skipping.
+2026-12-07 08:51:04,681 [INFO] src.bulk_downloader: Index saved: 1 solutions indexed
+2026-12-07 08:51:04,681 [INFO] src.bulk_downloader: 🌐 Downloaded and cached cpp solution for climbing-stairs-ii from Doocs
+2026-12-07 08:51:04,681 [INFO] src.bulk_downloader: 📦 DB hit: climbing-stairs-ii [cpp] from doocs/leetcode
+2026-12-07 08:51:04,682 [INFO] src.bulk_downloader: No Doocs extension mapping for language unknown
+2026-12-07 08:51:04,685 [WARNING] leetcode-auto-solver: AI explanation failed; continuing without it: Gemini unavailable
+2026-12-07 08:51:04,705 [WARNING] leetcode-auto-solver: AI explanation exceeded 0.02 seconds; continuing without it.
+2026-12-07 08:51:04,706 [WARNING] leetcode-auto-solver: Runtime Error in python3; trying a fresh cpp solution.
+2026-12-07 08:51:04,707 [WARNING] leetcode-auto-solver: Runtime Error in python3; trying a fresh cpp solution.
+2026-12-07 08:51:04,707 [WARNING] leetcode-auto-solver: Runtime Error in python3; trying a fresh cpp solution.
+2026-12-07 08:51:04,707 [INFO] leetcode-auto-solver: cpp fallback passed sample tests.
+2026-12-07 08:51:11,752 [INFO] leetcode-auto-solver: ============================================================
+2026-12-07 08:51:11,752 [INFO] leetcode-auto-solver: 🚀 LeetCode Daily Auto-Solver — Starting Pipeline
+2026-12-07 08:51:11,752 [INFO] leetcode-auto-solver: ============================================================
+2026-12-07 08:51:11,846 [INFO] src.leetcode_api: Daily challenge: [2086] Minimum Number of Food Buckets to Feed the Hamsters (Medium)
+2026-12-07 08:51:11,846 [INFO] leetcode-auto-solver: 📋 Daily Problem: [2086] Minimum Number of Food Buckets to Feed the Hamsters (Medium)
+2026-12-07 08:51:12,713 [INFO] src.leetcode_api: Fetched details for: Minimum Number of Food Buckets to Feed the Hamsters
+2026-12-07 08:51:12,713 [INFO] leetcode-auto-solver: 🌐 No local solution — searching public solution repositories...
+2026-12-07 08:51:13,169 [INFO] src.bulk_downloader: Index saved: 3755 solutions indexed
+2026-12-07 08:51:13,169 [INFO] src.bulk_downloader: 🌐 Downloaded and cached python3 solution for minimum-number-of-food-buckets-to-feed-the-hamsters from Doocs
+2026-12-07 08:51:13,171 [INFO] leetcode-auto-solver: Downloaded python3 solution from doocs/leetcode
+2026-12-07 08:51:13,172 [INFO] leetcode-auto-solver: Selected solution (643 chars)
+2026-12-07 08:51:13,173 [INFO] leetcode-auto-solver: Sample validation attempt 1/5
+2026-12-07 08:51:13,689 [INFO] src.browser_submitter: Browser context ready with session cookies
+2026-12-07 08:51:18,532 [ERROR] leetcode-auto-solver: Sample validation could not be completed
+Traceback (most recent call last):
+  File "/home/runner/work/LeetCode_autoSOL/LeetCode_autoSOL/src/main.py", line 302, in run
+    run_result = self.browser.run_code(slug, qid, current_candidate, sample_tests, self.lang)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/LeetCode_autoSOL/LeetCode_autoSOL/src/browser_submitter.py", line 320, in run_code
+    raise RuntimeError(f"Run returned {result['status']}")
+RuntimeError: Run returned 403

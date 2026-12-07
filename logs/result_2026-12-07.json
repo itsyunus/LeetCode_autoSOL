@@ -1,0 +1,18 @@
+{
+  "status": "auth_rejected",
+  "date": "2026-12-07T08:51:11.752264+00:00",
+  "problem": {
+    "id": "2086",
+    "title": "Minimum Number of Food Buckets to Feed the Hamsters",
+    "slug": "minimum-number-of-food-buckets-to-feed-the-hamsters",
+    "difficulty": "Medium",
+    "date": "2026-12-07",
+    "tags": [
+      "String",
+      "Dynamic Programming",
+      "Greedy"
+    ]
+  },
+  "submission": null,
+  "error": "LeetCode rejected validation authentication (HTTP 403)."
+}
