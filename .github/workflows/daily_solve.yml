@@ -10,6 +10,11 @@ on:
 
   workflow_dispatch:
     inputs:
+      auth_check_only:
+        description: "Only verify the saved LeetCode session (no submission or cookie updates)"
+        required: false
+        default: false
+        type: boolean
       dry_run:
         description: "Dry run (generate but don't submit)"
         required: false
@@ -60,21 +65,26 @@ jobs:
           LEETCODE_COOKIE_BUNDLE: ${{ secrets.LEETCODE_COOKIE_BUNDLE }}
           LEETCODE_SESSION: ${{ secrets.LEETCODE_SESSION }}
           LEETCODE_CSRF_TOKEN: ${{ secrets.LEETCODE_CSRF_TOKEN }}
-        run: python -m src.preflight
+        run: |
+          code=0
+          python -m src.preflight || code=$?
+          printf 'exit_code=%s\n' "$code" >> "$GITHUB_OUTPUT"
+          exit "$code"
 
       - name: 📲 Alert when preflight blocks the runner
-        if: failure() && steps.preflight.outcome == 'failure'
+        if: failure() && steps.preflight.outcome == 'failure' && !inputs.auth_check_only
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
-          ALERT_MESSAGE: "Cloudflare challenged the GitHub Action runner or LeetCode authentication failed. Manual session push required. Open the latest Actions run for the exact reason."
+          ALERT_MESSAGE: "LeetCode preflight blocked the daily solver. Open the run summary for the cause and next step. No solution was submitted."
         run: python -m src.notify
 
       # Automatic credential refresh is disabled; only existing repository secrets are used.
 
       # ── Solutions DB Cache ─────────────────────────────────
       - name: 💾 Cache solutions database
+        if: ${{ !inputs.auth_check_only }}
         uses: actions/cache@v5
         with:
           path: |
@@ -84,6 +94,7 @@ jobs:
           restore-keys: solutions-db-v1-
 
       - name: 📥 Download bulk solutions database
+        if: ${{ !inputs.auth_check_only }}
         continue-on-error: true
         run: |
           if [ ! -f "solutions_db/_master_index.json" ] || \
@@ -96,6 +107,7 @@ jobs:
 
       # ── Solve — uses GITHUB_ENV tokens if refreshed, otherwise falls back to secrets ──
       - name: 🧠 Solve daily challenge
+        if: ${{ !inputs.auth_check_only }}
         env:
           LEETCODE_COOKIE_BUNDLE: ${{ secrets.LEETCODE_COOKIE_BUNDLE }}
           LEETCODE_SESSION: ${{ secrets.LEETCODE_SESSION }}
@@ -127,7 +139,7 @@ jobs:
           python -m src.main
 
       - name: 🫀 Post-solve cookie capture
-        if: success()
+        if: success() && !inputs.auth_check_only
         env:
           LEETCODE_COOKIE_BUNDLE: ${{ secrets.LEETCODE_COOKIE_BUNDLE }}
           LEETCODE_SESSION: ${{ secrets.LEETCODE_SESSION }}
@@ -156,6 +168,10 @@ jobs:
 
       - name: Add execution summary
         if: always()
+        env:
+          PREFLIGHT_EXIT: ${{ steps.preflight.outputs.exit_code }}
+          AUTH_CHECK_ONLY: ${{ inputs.auth_check_only }}
+          SECRETS_URL: ${{ github.server_url }}/${{ github.repository }}/settings/secrets/actions
         run: |
           {
             echo "## LeetCode Auto-Solver"
@@ -163,6 +179,17 @@ jobs:
             echo "- Workflow: \`${{ github.workflow }}\`"
             echo "- Run: [#${{ github.run_number }}](${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }})"
             echo "- Dashboard and solver logs are attached under this run's **Artifacts** section."
+            case "$PREFLIGHT_EXIT" in
+              0) echo "- LeetCode preflight passed." ;;
+              20) echo "- LeetCode access was blocked or returned a challenge-like response. No submission was attempted." ;;
+              21) echo "- LeetCode credentials were missing, invalid, or signed out. Sign in normally, then refresh the active cookie pair in [Actions secrets]($SECRETS_URL). If LEETCODE_COOKIE_BUNDLE is set, it takes precedence over the legacy secrets." ;;
+              22) echo "- LeetCode preflight was inconclusive. See the preflight log for the HTTP or network error." ;;
+              "") echo "- LeetCode preflight did not report a result. Check the earlier steps." ;;
+              *) echo "- LeetCode preflight failed unexpectedly (exit $PREFLIGHT_EXIT)." ;;
+            esac
+            if [ "$AUTH_CHECK_ONLY" = "true" ]; then
+              echo "- Auth check only: the solver and cookie updates were not run."
+            fi
             echo "- Dry run: \`${{ github.event.inputs.dry_run || 'false' }}\`"
           } >> "$GITHUB_STEP_SUMMARY"
 
