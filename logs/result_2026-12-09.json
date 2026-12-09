@@ -1,0 +1,20 @@
+{
+  "status": "dry_run",
+  "date": "2026-12-09T11:13:10.694195+00:00",
+  "problem": {
+    "id": "2301",
+    "title": "Match Substring After Replacement",
+    "slug": "match-substring-after-replacement",
+    "difficulty": "Hard",
+    "date": "2026-12-09",
+    "tags": [
+      "Array",
+      "Hash Table",
+      "String",
+      "String Matching"
+    ]
+  },
+  "submission": null,
+  "error": null,
+  "solution_code": "class Solution:\n  def matchReplacement(\n      self,\n      s: str,\n      sub: str,\n      mappings: list[list[str]],\n  ) -> bool:\n    isMapped = [[False] * 128 for _ in range(128)]\n\n    for old, new in mappings:\n      isMapped[ord(old)][ord(new)] = True\n\n    for i in range(len(s)):\n      if self._canTransform(s, i, sub, isMapped):\n        return True\n\n    return False\n\n  def _canTransform(\n      self,\n      s: str,\n      start: int,\n      sub: str,\n      isMapped: list[list[bool]],\n  ) -> bool:\n    if start + len(sub) > len(s):\n      return False\n\n    for i in range(len(sub)):\n      a = sub[i]\n      b = s[start + i]\n      if a != b and not isMapped[ord(a)][ord(b)]:\n        return False\n\n    return True\n"
+}

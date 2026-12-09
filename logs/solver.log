@@ -1512,3 +1512,23 @@ Traceback (most recent call last):
   File "/home/runner/work/LeetCode_autoSOL/LeetCode_autoSOL/src/browser_submitter.py", line 320, in run_code
     raise RuntimeError(f"Run returned {result['status']}")
 RuntimeError: Run returned 403
+2026-12-09 11:13:02,293 [INFO] src.leetcode_api: Problem 'example-problem' was accepted on challenge date 2026-11-12 — skipping.
+2026-12-09 11:13:02,295 [INFO] src.bulk_downloader: Index saved: 1 solutions indexed
+2026-12-09 11:13:02,296 [INFO] src.bulk_downloader: 🌐 Downloaded and cached cpp solution for climbing-stairs-ii from Doocs
+2026-12-09 11:13:02,296 [INFO] src.bulk_downloader: 📦 DB hit: climbing-stairs-ii [cpp] from doocs/leetcode
+2026-12-09 11:13:02,297 [INFO] src.bulk_downloader: No Doocs extension mapping for language unknown
+2026-12-09 11:13:02,301 [WARNING] leetcode-auto-solver: AI explanation failed; continuing without it: Gemini unavailable
+2026-12-09 11:13:02,321 [WARNING] leetcode-auto-solver: AI explanation exceeded 0.02 seconds; continuing without it.
+2026-12-09 11:13:02,323 [WARNING] leetcode-auto-solver: Runtime Error in python3; trying a fresh cpp solution.
+2026-12-09 11:13:02,324 [WARNING] leetcode-auto-solver: Runtime Error in python3; trying a fresh cpp solution.
+2026-12-09 11:13:02,324 [WARNING] leetcode-auto-solver: Runtime Error in python3; trying a fresh cpp solution.
+2026-12-09 11:13:02,324 [INFO] leetcode-auto-solver: cpp fallback passed sample tests.
+2026-12-09 11:13:10,694 [INFO] leetcode-auto-solver: ============================================================
+2026-12-09 11:13:10,694 [INFO] leetcode-auto-solver: 🚀 LeetCode Daily Auto-Solver — Starting Pipeline
+2026-12-09 11:13:10,694 [INFO] leetcode-auto-solver: ============================================================
+2026-12-09 11:13:10,793 [INFO] src.leetcode_api: Daily challenge: [2301] Match Substring After Replacement (Hard)
+2026-12-09 11:13:10,793 [INFO] leetcode-auto-solver: 📋 Daily Problem: [2301] Match Substring After Replacement (Hard)
+2026-12-09 11:13:10,954 [INFO] src.leetcode_api: Fetched details for: Match Substring After Replacement
+2026-12-09 11:13:10,954 [INFO] src.bulk_downloader: 📦 DB hit: match-substring-after-replacement [python3] from walkccc/LeetCode
+2026-12-09 11:13:10,954 [INFO] leetcode-auto-solver: 📦 Found in bulk solutions DB — using pre-downloaded solution
+2026-12-09 11:13:10,955 [INFO] leetcode-auto-solver: DRY RUN — skipping submission
