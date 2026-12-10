@@ -1532,3 +1532,89 @@ RuntimeError: Run returned 403
 2026-12-09 11:13:10,954 [INFO] src.bulk_downloader: 📦 DB hit: match-substring-after-replacement [python3] from walkccc/LeetCode
 2026-12-09 11:13:10,954 [INFO] leetcode-auto-solver: 📦 Found in bulk solutions DB — using pre-downloaded solution
 2026-12-09 11:13:10,955 [INFO] leetcode-auto-solver: DRY RUN — skipping submission
+2026-12-10 14:48:31,468 [INFO] src.leetcode_api: Problem 'example-problem' was accepted on challenge date 2026-11-12 — skipping.
+2026-12-10 14:48:31,470 [INFO] src.bulk_downloader: Index saved: 1 solutions indexed
+2026-12-10 14:48:31,470 [INFO] src.bulk_downloader: 🌐 Downloaded and cached cpp solution for climbing-stairs-ii from Doocs
+2026-12-10 14:48:31,470 [INFO] src.bulk_downloader: 📦 DB hit: climbing-stairs-ii [cpp] from doocs/leetcode
+2026-12-10 14:48:31,471 [INFO] src.bulk_downloader: No Doocs extension mapping for language unknown
+2026-12-10 14:48:31,474 [WARNING] leetcode-auto-solver: AI explanation failed; continuing without it: Gemini unavailable
+2026-12-10 14:48:31,494 [WARNING] leetcode-auto-solver: AI explanation exceeded 0.02 seconds; continuing without it.
+2026-12-10 14:48:31,495 [WARNING] leetcode-auto-solver: Runtime Error in python3; trying a fresh cpp solution.
+2026-12-10 14:48:31,496 [WARNING] leetcode-auto-solver: Runtime Error in python3; trying a fresh cpp solution.
+2026-12-10 14:48:31,496 [WARNING] leetcode-auto-solver: Runtime Error in python3; trying a fresh cpp solution.
+2026-12-10 14:48:31,496 [INFO] leetcode-auto-solver: cpp fallback passed sample tests.
+2026-12-10 14:48:34,972 [INFO] leetcode-auto-solver: ============================================================
+2026-12-10 14:48:34,972 [INFO] leetcode-auto-solver: 🚀 LeetCode Daily Auto-Solver — Starting Pipeline
+2026-12-10 14:48:34,972 [INFO] leetcode-auto-solver: ============================================================
+2026-12-10 14:48:35,175 [INFO] src.leetcode_api: Daily challenge: [2295] Replace Elements in an Array (Medium)
+2026-12-10 14:48:35,176 [INFO] leetcode-auto-solver: 📋 Daily Problem: [2295] Replace Elements in an Array (Medium)
+2026-12-10 14:48:35,452 [INFO] src.leetcode_api: Fetched details for: Replace Elements in an Array
+2026-12-10 14:48:35,452 [INFO] src.bulk_downloader: 📦 DB hit: replace-elements-in-an-array [python3] from walkccc/LeetCode
+2026-12-10 14:48:35,452 [INFO] leetcode-auto-solver: 📦 Found in bulk solutions DB — using pre-downloaded solution
+2026-12-10 14:48:35,453 [INFO] leetcode-auto-solver: Sample validation attempt 1/5
+2026-12-10 14:48:36,023 [INFO] src.browser_submitter: Browser context ready with session cookies
+2026-12-10 14:48:43,190 [INFO] leetcode-auto-solver: Sample tests passed
+2026-12-10 14:48:43,190 [INFO] leetcode-auto-solver: 📤 Submission attempt 1/5
+2026-12-10 14:48:43,233 [INFO] src.browser_submitter: Navigating to https://leetcode.com/problems/replace-elements-in-an-array/...
+2026-12-10 14:48:46,460 [INFO] src.browser_submitter: ✅ Submitted! Submission ID: 2214041893
+2026-12-10 14:48:48,379 [WARNING] src.browser_submitter: Submission 2214041893 status poll 1/20 temporarily failed: Page.evaluate: Error: LeetCode status check returned non-JSON HTTP 403
+    at eval (eval at evaluate (:370:30), <anonymous>:9:31)
+    at async <anonymous>:381:23
+2026-12-10 14:48:50,476 [WARNING] src.browser_submitter: Submission 2214041893 status poll 2/20 temporarily failed: Page.evaluate: Error: LeetCode status check returned non-JSON HTTP 403
+    at eval (eval at evaluate (:370:30), <anonymous>:9:31)
+    at async <anonymous>:381:23
+2026-12-10 14:48:54,575 [WARNING] src.browser_submitter: Submission 2214041893 status poll 3/20 temporarily failed: Page.evaluate: Error: LeetCode status check returned non-JSON HTTP 403
+    at eval (eval at evaluate (:370:30), <anonymous>:9:31)
+    at async <anonymous>:381:23
+2026-12-10 14:49:00,699 [WARNING] src.browser_submitter: Submission 2214041893 status poll 4/20 temporarily failed: Page.evaluate: Error: LeetCode status check returned non-JSON HTTP 403
+    at eval (eval at evaluate (:370:30), <anonymous>:9:31)
+    at async <anonymous>:381:23
+2026-12-10 14:49:09,004 [WARNING] src.browser_submitter: Submission 2214041893 status poll 5/20 temporarily failed: Page.evaluate: Error: LeetCode status check returned non-JSON HTTP 403
+    at eval (eval at evaluate (:370:30), <anonymous>:9:31)
+    at async <anonymous>:381:23
+2026-12-10 14:49:19,124 [WARNING] src.browser_submitter: Submission 2214041893 status poll 6/20 temporarily failed: Page.evaluate: Error: LeetCode status check returned non-JSON HTTP 403
+    at eval (eval at evaluate (:370:30), <anonymous>:9:31)
+    at async <anonymous>:381:23
+2026-12-10 14:49:29,410 [WARNING] src.browser_submitter: Submission 2214041893 status poll 7/20 temporarily failed: Page.evaluate: Error: LeetCode status check returned non-JSON HTTP 403
+    at eval (eval at evaluate (:370:30), <anonymous>:9:31)
+    at async <anonymous>:381:23
+2026-12-10 14:49:39,509 [WARNING] src.browser_submitter: Submission 2214041893 status poll 8/20 temporarily failed: Page.evaluate: Error: LeetCode status check returned non-JSON HTTP 403
+    at eval (eval at evaluate (:370:30), <anonymous>:9:31)
+    at async <anonymous>:381:23
+2026-12-10 14:49:49,616 [WARNING] src.browser_submitter: Submission 2214041893 status poll 9/20 temporarily failed: Page.evaluate: Error: LeetCode status check returned non-JSON HTTP 403
+    at eval (eval at evaluate (:370:30), <anonymous>:9:31)
+    at async <anonymous>:381:23
+2026-12-10 14:49:59,717 [WARNING] src.browser_submitter: Submission 2214041893 status poll 10/20 temporarily failed: Page.evaluate: Error: LeetCode status check returned non-JSON HTTP 403
+    at eval (eval at evaluate (:370:30), <anonymous>:9:31)
+    at async <anonymous>:381:23
+2026-12-10 14:50:09,839 [WARNING] src.browser_submitter: Submission 2214041893 status poll 11/20 temporarily failed: Page.evaluate: Error: LeetCode status check returned non-JSON HTTP 403
+    at eval (eval at evaluate (:370:30), <anonymous>:9:31)
+    at async <anonymous>:381:23
+2026-12-10 14:50:20,017 [WARNING] src.browser_submitter: Submission 2214041893 status poll 12/20 temporarily failed: Page.evaluate: Error: LeetCode status check returned non-JSON HTTP 403
+    at eval (eval at evaluate (:370:30), <anonymous>:9:31)
+    at async <anonymous>:381:23
+2026-12-10 14:50:30,218 [WARNING] src.browser_submitter: Submission 2214041893 status poll 13/20 temporarily failed: Page.evaluate: Error: LeetCode status check returned non-JSON HTTP 403
+    at eval (eval at evaluate (:370:30), <anonymous>:9:31)
+    at async <anonymous>:381:23
+2026-12-10 14:50:40,409 [WARNING] src.browser_submitter: Submission 2214041893 status poll 14/20 temporarily failed: Page.evaluate: Error: LeetCode status check returned non-JSON HTTP 403
+    at eval (eval at evaluate (:370:30), <anonymous>:9:31)
+    at async <anonymous>:381:23
+2026-12-10 14:50:50,515 [WARNING] src.browser_submitter: Submission 2214041893 status poll 15/20 temporarily failed: Page.evaluate: Error: LeetCode status check returned non-JSON HTTP 403
+    at eval (eval at evaluate (:370:30), <anonymous>:9:31)
+    at async <anonymous>:381:23
+2026-12-10 14:51:00,642 [WARNING] src.browser_submitter: Submission 2214041893 status poll 16/20 temporarily failed: Page.evaluate: Error: LeetCode status check returned non-JSON HTTP 403
+    at eval (eval at evaluate (:370:30), <anonymous>:9:31)
+    at async <anonymous>:381:23
+2026-12-10 14:51:10,780 [WARNING] src.browser_submitter: Submission 2214041893 status poll 17/20 temporarily failed: Page.evaluate: Error: LeetCode status check returned non-JSON HTTP 403
+    at eval (eval at evaluate (:370:30), <anonymous>:9:31)
+    at async <anonymous>:381:23
+2026-12-10 14:51:20,897 [WARNING] src.browser_submitter: Submission 2214041893 status poll 18/20 temporarily failed: Page.evaluate: Error: LeetCode status check returned non-JSON HTTP 403
+    at eval (eval at evaluate (:370:30), <anonymous>:9:31)
+    at async <anonymous>:381:23
+2026-12-10 14:51:31,002 [WARNING] src.browser_submitter: Submission 2214041893 status poll 19/20 temporarily failed: Page.evaluate: Error: LeetCode status check returned non-JSON HTTP 403
+    at eval (eval at evaluate (:370:30), <anonymous>:9:31)
+    at async <anonymous>:381:23
+2026-12-10 14:51:41,158 [WARNING] src.browser_submitter: Submission 2214041893 status poll 20/20 temporarily failed: Page.evaluate: Error: LeetCode status check returned non-JSON HTTP 403
+    at eval (eval at evaluate (:370:30), <anonymous>:9:31)
+    at async <anonymous>:381:23
+2026-12-10 14:51:51,172 [WARNING] leetcode-auto-solver: Submission 2214041893 status polling failed; attempting GraphQL reconciliation: Could not verify submission 2214041893 after 20 polls; the submission may still be processing

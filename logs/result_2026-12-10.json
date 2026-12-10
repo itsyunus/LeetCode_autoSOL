@@ -1,0 +1,23 @@
+{
+  "status": "submitted_unverified",
+  "date": "2026-12-10T14:48:34.972372+00:00",
+  "problem": {
+    "id": "2295",
+    "title": "Replace Elements in an Array",
+    "slug": "replace-elements-in-an-array",
+    "difficulty": "Medium",
+    "date": "2026-12-10",
+    "tags": [
+      "Array",
+      "Hash Table",
+      "Simulation"
+    ]
+  },
+  "submission": {
+    "id": 2214041893,
+    "status": "verification_pending",
+    "language": "python3",
+    "attempts": 1
+  },
+  "error": "LeetCode returned submission ID 2214041893, but REST polling and GraphQL reconciliation could not confirm a terminal verdict: Could not verify submission 2214041893 after 20 polls; the submission may still be processing. The solver stopped to avoid a duplicate submission."
+}
